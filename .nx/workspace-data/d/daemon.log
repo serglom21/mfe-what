@@ -1,0 +1,986 @@
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:49.015Z - [Client] Starting new daemon server in background
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:49.017Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.177Z - New daemon starting from: /Users/sergiolombana/Documents/mfe-test/mfe-what/node_modules/.pnpm/nx@22.5.1/node_modules/nx/src/daemon/server/server.js
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.177Z - New daemon __dirname: /Users/sergiolombana/Documents/mfe-test/mfe-what/node_modules/.pnpm/nx@22.5.1/node_modules/nx/src/daemon/server
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.177Z - New daemon nxVersion: 22.5.1
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.178Z - New daemon getInstalledNxVersion(): 22.5.1
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.180Z - [Server] Starting outdated check interval (20ms)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.181Z - Started listening on: /private/var/folders/9q/6tqbgyws2yzdzm8dkw4hz5_00000gn/T/660b6b6a5d696719b425/d.sock
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.182Z - [WATCHER]: Subscribed to changes within: /Users/sergiolombana/Documents/mfe-test/mfe-what (native)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.182Z - [NX-CONSOLE]: Pulling latest Nx (latest) to check console status...
+Fetching nx...
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:49.185Z - [Client] Server available after 15 attempts
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:49.185Z - [Client] Daemon server started, pid=13633
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:49.186Z - [Messenger] Setting up socket listeners
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:49.186Z - [Messenger] listen() complete
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:49.186Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:49.186Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.930Z - Established a connection. Number of open connections: 1
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.930Z - Established a connection. Number of open connections: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.931Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.931Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.931Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.932Z - Closed a connection. Number of open connections: 1
+Time for 'plugin worker 13639 code loading' 6.804291000589728
+Time for 'plugin worker 13640 code loading' 6.526417000219226
+Time for 'plugin worker 13641 code loading' 6.2377080004662275
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:49.982Z - Time taken for 'start-plugin-worker:/Users/sergiolombana/Documents/mfe-test/mfe-what/node_modules/.pnpm/nx@22.5.1/node_modules/nx/src/plugins/js' 54.01745899952948ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.115Z - Time taken for 'Load Nx Plugin: /Users/sergiolombana/Documents/mfe-test/mfe-what/node_modules/.pnpm/nx@22.5.1/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 189.65045800060034ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.115Z - Time taken for 'Load Nx Plugin: /Users/sergiolombana/Documents/mfe-test/mfe-what/node_modules/.pnpm/nx@22.5.1/node_modules/nx/src/plugins/package-json' 189.92554199881852ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.121Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.121Z - [REQUEST]: 
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.121Z - [REQUEST]: 
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.122Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.126Z - Time taken for 'loadDefaultNxPlugins' 196.45112499967217ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 21.32791700027883
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.422Z - Time taken for 'build-project-configs' 288.69612500071526ms
+Time for 'build typescript dependencies' 39.16320800036192
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.469Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.473Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.473Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.473Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.473Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.474Z - Time taken for 'total for creating and serializing project graph' 541.8803329989314ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.475Z - Done responding to the client project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.475Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 542. Response time: 2.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:50.475Z - [Messenger] Received message, length: 139953
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:50.476Z - [Messenger] Sending message type: PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.477Z - Received raw message of length 558
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.477Z - Received json message of type PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:50.477Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.480Z - Serializing response for PRE_TASKS_EXECUTION message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.480Z - Responding to PRE_TASKS_EXECUTION message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.480Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.480Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.480Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 3. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.480Z - Time taken for 'preTasksExecution' 3.01795900054276ms
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:50.481Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:50.543Z - [Messenger] Sending message type: HASH_TASKS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:50.543Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.543Z - Received raw message of length 8518
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.544Z - Received json message of type HASH_TASKS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.544Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.547Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 377.875µs - processed 5 tasks (setup: 139.917µs, parallel_planning: 235.667µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 2.982209ms - processed 5 plans (setup: 113.792µs, hashing: 2.86725ms, assembly: 790.625µs)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.553Z - Serializing response for HASH_TASKS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.554Z - Responding to HASH_TASKS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.554Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.554Z - Time taken for 'write cache' 2.7645830009132624ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.555Z - Done responding to the client handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.555Z - Handled json message HASH_TASKS. Handling time: 9. Response time: 2.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:50.555Z - [Messenger] Received message, length: 66664
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:50.622Z - [Messenger] Sending message type: GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:50.623Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.623Z - Received raw message of length 250
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.623Z - Received json message of type GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.647Z - Serializing response for GET_ESTIMATED_TASK_TIMINGS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.647Z - Responding to GET_ESTIMATED_TASK_TIMINGS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.647Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.647Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:50.647Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 24. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:50.647Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:52.880Z - [NX-CONSOLE]: Successfully pulled latest Nx to /private/var/folders/9q/6tqbgyws2yzdzm8dkw4hz5_00000gn/T/tmp-13633-lcQDAzS24TNM
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.113Z - [NX-CONSOLE]: Using local implementation (NX_USE_LOCAL=true or inner call)
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.114Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.540Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.541Z - Received raw message of length 176
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.541Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.541Z - Received json message of type RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.544Z - Serializing response for RECORD_OUTPUTS_HASH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.544Z - Responding to RECORD_OUTPUTS_HASH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.544Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.544Z - Done responding to the client recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.544Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.544Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.558Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.559Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.559Z - Received raw message of length 172
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.559Z - Received json message of type RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.564Z - Serializing response for RECORD_OUTPUTS_HASH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.564Z - Responding to RECORD_OUTPUTS_HASH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.564Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.564Z - Done responding to the client recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.564Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 5. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.564Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.574Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.574Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.574Z - Received raw message of length 167
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.574Z - Received json message of type RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.578Z - Serializing response for RECORD_OUTPUTS_HASH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.578Z - Responding to RECORD_OUTPUTS_HASH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.578Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.578Z - Done responding to the client recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.578Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 4. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.578Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.587Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.587Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.587Z - Received raw message of length 164
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.587Z - Received json message of type RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.590Z - Serializing response for RECORD_OUTPUTS_HASH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.590Z - Responding to RECORD_OUTPUTS_HASH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.590Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.590Z - Done responding to the client recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.590Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.590Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.598Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.598Z - Received raw message of length 163
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.598Z - Received json message of type RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.598Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.600Z - Serializing response for RECORD_OUTPUTS_HASH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.600Z - Responding to RECORD_OUTPUTS_HASH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.600Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.600Z - Done responding to the client recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.600Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.600Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.609Z - [Messenger] Sending message type: RECORD_TASK_RUNS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.610Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.610Z - Received raw message of length 879
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.610Z - Received json message of type RECORD_TASK_RUNS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.611Z - Serializing response for RECORD_TASK_RUNS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.611Z - Responding to RECORD_TASK_RUNS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.611Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.611Z - Done responding to the client handleRecordTaskRuns
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.611Z - Handled json message RECORD_TASK_RUNS. Handling time: 1. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.611Z - [Messenger] Received message, length: 4
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.611Z - [Messenger] Sending message type: GET_FLAKY_TASKS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.611Z - Received raw message of length 150
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.611Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.611Z - Received json message of type GET_FLAKY_TASKS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.612Z - Serializing response for GET_FLAKY_TASKS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.612Z - Responding to GET_FLAKY_TASKS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.612Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.612Z - Done responding to the client handleGetFlakyTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.612Z - Handled json message GET_FLAKY_TASKS. Handling time: 1. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.612Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.635Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.893Z - [Messenger] Sending message type: POST_TASKS_EXECUTION
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.894Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.894Z - Received raw message of length 60780
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.895Z - Received json message of type POST_TASKS_EXECUTION
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.895Z - Serializing response for POST_TASKS_EXECUTION message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.895Z - Responding to POST_TASKS_EXECUTION message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.895Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.895Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.895Z - Handled json message POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.895Z - Time taken for 'postTasksExecution' 0.19137500040233135ms
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:53.895Z - [Messenger] Received message, length: 4
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:53.913Z - Closed a connection. Number of open connections: 0
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.552Z - Established a connection. Number of open connections: 1
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.552Z - Closed a connection. Number of open connections: 0
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.553Z - Established a connection. Number of open connections: 1
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.553Z - Closed a connection. Number of open connections: 0
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.553Z - Established a connection. Number of open connections: 1
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.553Z - [Messenger] Setting up socket listeners
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.554Z - [Messenger] listen() complete
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.555Z - [Messenger] Sending message type: GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.555Z - Established a connection. Number of open connections: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.556Z - Closed a connection. Number of open connections: 1
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.555Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.556Z - Established a connection. Number of open connections: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.557Z - Closed a connection. Number of open connections: 1
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.557Z - Established a connection. Number of open connections: 2
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.557Z - [Messenger] Setting up socket listeners
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.558Z - [Messenger] listen() complete
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.559Z - [Messenger] Sending message type: GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.559Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.560Z - Established a connection. Number of open connections: 3
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.560Z - Closed a connection. Number of open connections: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.561Z - Established a connection. Number of open connections: 3
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.561Z - Closed a connection. Number of open connections: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.562Z - Established a connection. Number of open connections: 3
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.561Z - [Messenger] Setting up socket listeners
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.562Z - [Messenger] listen() complete
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.563Z - Established a connection. Number of open connections: 4
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.563Z - Closed a connection. Number of open connections: 3
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.564Z - Established a connection. Number of open connections: 4
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.564Z - [Messenger] Sending message type: GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.564Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.564Z - Closed a connection. Number of open connections: 3
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.564Z - Established a connection. Number of open connections: 4
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.564Z - [Messenger] Setting up socket listeners
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.565Z - [Messenger] listen() complete
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.566Z - [Messenger] Sending message type: GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.566Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.568Z - Established a connection. Number of open connections: 5
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.569Z - Closed a connection. Number of open connections: 4
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.570Z - Established a connection. Number of open connections: 5
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.571Z - Closed a connection. Number of open connections: 4
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.571Z - Established a connection. Number of open connections: 5
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.571Z - [Messenger] Setting up socket listeners
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.572Z - [Messenger] listen() complete
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.572Z - [Messenger] Sending message type: GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.573Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.574Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.574Z - Received json message of type GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.574Z - Serializing response for GET_NX_CONSOLE_STATUS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.574Z - Responding to GET_NX_CONSOLE_STATUS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.574Z - [REQUEST]: Responding to the client. handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.574Z - Done responding to the client handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.574Z - Handled json message GET_NX_CONSOLE_STATUS. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.575Z - [Messenger] Received message, length: 22
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.578Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.578Z - Received json message of type GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.578Z - Serializing response for GET_NX_CONSOLE_STATUS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.578Z - Responding to GET_NX_CONSOLE_STATUS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.578Z - [REQUEST]: Responding to the client. handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.578Z - Done responding to the client handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.578Z - Handled json message GET_NX_CONSOLE_STATUS. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.578Z - [Messenger] Received message, length: 22
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.583Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.583Z - Received json message of type GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.583Z - Serializing response for GET_NX_CONSOLE_STATUS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.583Z - Responding to GET_NX_CONSOLE_STATUS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.583Z - [REQUEST]: Responding to the client. handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.583Z - Done responding to the client handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.583Z - Handled json message GET_NX_CONSOLE_STATUS. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.584Z - [Messenger] Received message, length: 22
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.584Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.584Z - Received json message of type GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.584Z - Serializing response for GET_NX_CONSOLE_STATUS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.584Z - Responding to GET_NX_CONSOLE_STATUS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.584Z - [REQUEST]: Responding to the client. handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.584Z - Done responding to the client handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.584Z - Handled json message GET_NX_CONSOLE_STATUS. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.585Z - [Messenger] Received message, length: 22
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.589Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.589Z - Received json message of type GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.589Z - Serializing response for GET_NX_CONSOLE_STATUS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.589Z - Responding to GET_NX_CONSOLE_STATUS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.589Z - [REQUEST]: Responding to the client. handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.590Z - Done responding to the client handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.590Z - Handled json message GET_NX_CONSOLE_STATUS. Handling time: 0. Response time: 1.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.590Z - [Messenger] Received message, length: 22
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.630Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.630Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.630Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.630Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.630Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.631Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.632Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.633Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.634Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.634Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.634Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.634Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.636Z - Time taken for 'total for creating and serializing project graph' 3.6867500003427267ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.636Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.636Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.636Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.636Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.640Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.640Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.640Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.640Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.641Z - Time taken for 'total for creating and serializing project graph' 4.207959000021219ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.642Z - Done responding to the client project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.642Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 4. Response time: 2.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.642Z - Done responding to the client project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.642Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 4. Response time: 8.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.642Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.642Z - [Messenger] Received message, length: 139953
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.642Z - [Messenger] Received message, length: 139953
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.642Z - Received raw message of length 32
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.642Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.642Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.642Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.642Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.642Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.642Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.644Z - [Messenger] Sending message type: PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.644Z - [Messenger] Sending message type: PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.644Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.644Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.645Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.645Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.645Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.645Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.645Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.645Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.645Z - Time taken for 'total for creating and serializing project graph' 2.7942909989506006ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.646Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.646Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.646Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.646Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.648Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.648Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.648Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.648Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Received raw message of length 482
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Received json message of type PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Serializing response for PRE_TASKS_EXECUTION message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Responding to PRE_TASKS_EXECUTION message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Received raw message of length 482
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Received json message of type PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.649Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Serializing response for PRE_TASKS_EXECUTION message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Responding to PRE_TASKS_EXECUTION message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.649Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.649Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.650Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.650Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.650Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.650Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.653Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.653Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.653Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.653Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.653Z - Time taken for 'total for creating and serializing project graph' 2.4059580005705357ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.654Z - Done responding to the client project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.654Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3. Response time: 9.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.654Z - Done responding to the client project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.654Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 2. Response time: 6.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.654Z - Done responding to the client project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.654Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3. Response time: 1.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.654Z - [Messenger] Received message, length: 139953
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.655Z - [Messenger] Received message, length: 139953
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.655Z - [Messenger] Received message, length: 139953
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.656Z - [Messenger] Sending message type: PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.656Z - [Messenger] Sending message type: PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.657Z - [Messenger] Sending message type: PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Received raw message of length 480
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Received json message of type PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.657Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.657Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.657Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Serializing response for PRE_TASKS_EXECUTION message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Responding to PRE_TASKS_EXECUTION message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Received raw message of length 481
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Received json message of type PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.657Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Serializing response for PRE_TASKS_EXECUTION message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Responding to PRE_TASKS_EXECUTION message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.657Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.658Z - Time taken for 'preTasksExecution' 0.22699999995529652ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.658Z - Received raw message of length 480
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.658Z - Received json message of type PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.657Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.658Z - Serializing response for PRE_TASKS_EXECUTION message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.658Z - Responding to PRE_TASKS_EXECUTION message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.658Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.658Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.658Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.658Z - Time taken for 'preTasksExecution' 0.10325000062584877ms
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.658Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.696Z - [Messenger] Sending message type: HASH_TASKS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.696Z - [Messenger] Sending message type: HASH_TASKS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.696Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.696Z - Received raw message of length 6786
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.696Z - Received json message of type HASH_TASKS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.696Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.697Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.699Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 277.083µs - processed 2 tasks (setup: 161.25µs, parallel_planning: 112.625µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 1.456542ms - processed 2 plans (setup: 65.875µs, hashing: 1.38975ms, assembly: 550.958µs)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.702Z - Serializing response for HASH_TASKS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.702Z - Responding to HASH_TASKS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.702Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.702Z - Time taken for 'write cache' 2.6039590016007423ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.702Z - Received raw message of length 6758
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.702Z - Received json message of type HASH_TASKS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.702Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.705Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 259.209µs - processed 2 tasks (setup: 131.917µs, parallel_planning: 125.833µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 1.156125ms - processed 2 plans (setup: 64.083µs, hashing: 1.091166ms, assembly: 303.125µs)
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.707Z - [Messenger] Sending message type: HASH_TASKS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.707Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.707Z - Serializing response for HASH_TASKS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.707Z - Responding to HASH_TASKS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.707Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.707Z - Time taken for 'write cache' 2.4477090016007423ms
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.707Z - [Messenger] Sending message type: HASH_TASKS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.707Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.708Z - Received raw message of length 6702
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.708Z - [Messenger] Sending message type: HASH_TASKS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.708Z - Received json message of type HASH_TASKS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.708Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.708Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.710Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 232µs - processed 2 tasks (setup: 130.334µs, parallel_planning: 100.292µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 1.25825ms - processed 2 plans (setup: 64.417µs, hashing: 1.193125ms, assembly: 363.125µs)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.712Z - Serializing response for HASH_TASKS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.712Z - Responding to HASH_TASKS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.712Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.713Z - Received raw message of length 6702
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.713Z - Received json message of type HASH_TASKS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.713Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.715Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 225.833µs - processed 2 tasks (setup: 143.875µs, parallel_planning: 77.875µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 1.265792ms - processed 2 plans (setup: 67.167µs, hashing: 1.197875ms, assembly: 335.375µs)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.717Z - Serializing response for HASH_TASKS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.717Z - Responding to HASH_TASKS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.717Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.717Z - Time taken for 'write cache' 2.277625000104308ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.717Z - Done responding to the client handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.717Z - Handled json message HASH_TASKS. Handling time: 6. Response time: 15.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.717Z - Received raw message of length 6730
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.717Z - Received json message of type HASH_TASKS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.717Z - [Messenger] Received message, length: 26706
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.717Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.720Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 332µs - processed 2 tasks (setup: 134.416µs, parallel_planning: 196.333µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 1.305875ms - processed 2 plans (setup: 76.625µs, hashing: 1.226833ms, assembly: 408.542µs)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.722Z - Serializing response for HASH_TASKS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.722Z - Responding to HASH_TASKS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.722Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.723Z - Time taken for 'write cache' 2.6332919988781214ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.723Z - Done responding to the client handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.723Z - Handled json message HASH_TASKS. Handling time: 5. Response time: 16.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.723Z - Done responding to the client handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.723Z - Handled json message HASH_TASKS. Handling time: 4. Response time: 11.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.723Z - Done responding to the client handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.723Z - Handled json message HASH_TASKS. Handling time: 4. Response time: 6.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.723Z - Done responding to the client handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.723Z - Handled json message HASH_TASKS. Handling time: 5. Response time: 1.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.723Z - [Messenger] Received message, length: 26684
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.723Z - [Messenger] Received message, length: 26641
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.723Z - [Messenger] Received message, length: 26638
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.723Z - [Messenger] Received message, length: 26660
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.907Z - [Messenger] Sending message type: GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.907Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.907Z - Received raw message of length 131
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.907Z - Received json message of type GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.907Z - Serializing response for GET_ESTIMATED_TASK_TIMINGS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.907Z - Responding to GET_ESTIMATED_TASK_TIMINGS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.907Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.907Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.907Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.908Z - [Messenger] Received message, length: 23
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.912Z - [Messenger] Sending message type: OUTPUTS_HASHES_MATCH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.912Z - Received raw message of length 168
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.912Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.912Z - Received json message of type OUTPUTS_HASHES_MATCH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.915Z - Serializing response for OUTPUTS_HASHES_MATCH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.915Z - Responding to OUTPUTS_HASHES_MATCH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.915Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.915Z - Done responding to the client outputsHashesMatch
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.915Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 3. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.915Z - [Messenger] Received message, length: 4
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.916Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.916Z - Received raw message of length 167
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.916Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.916Z - Received json message of type RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.919Z - Serializing response for RECORD_OUTPUTS_HASH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.919Z - Responding to RECORD_OUTPUTS_HASH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.919Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.919Z - Done responding to the client recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.919Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.919Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.920Z - [Messenger] Sending message type: GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.920Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.920Z - Received raw message of length 135
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.920Z - Received json message of type GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.920Z - Serializing response for GET_ESTIMATED_TASK_TIMINGS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.920Z - Responding to GET_ESTIMATED_TASK_TIMINGS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.920Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.920Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.920Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.921Z - [Messenger] Received message, length: 25
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.924Z - [Messenger] Sending message type: OUTPUTS_HASHES_MATCH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.925Z - Received raw message of length 177
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.925Z - Received json message of type OUTPUTS_HASHES_MATCH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.925Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.926Z - Serializing response for OUTPUTS_HASHES_MATCH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.926Z - Responding to OUTPUTS_HASHES_MATCH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.927Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.927Z - Done responding to the client outputsHashesMatch
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.927Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 1. Response time: 1.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.927Z - [Messenger] Received message, length: 4
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.927Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.928Z - Received raw message of length 176
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.928Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.928Z - Received json message of type RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.930Z - Serializing response for RECORD_OUTPUTS_HASH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.930Z - Responding to RECORD_OUTPUTS_HASH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.930Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.930Z - Done responding to the client recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.930Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 1. Response time: 1.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.930Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.936Z - [Messenger] Sending message type: GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.937Z - Received raw message of length 133
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.937Z - Received json message of type GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.937Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.937Z - Serializing response for GET_ESTIMATED_TASK_TIMINGS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.937Z - Responding to GET_ESTIMATED_TASK_TIMINGS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.937Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.937Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.937Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.938Z - [Messenger] Received message, length: 24
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.941Z - [Messenger] Sending message type: OUTPUTS_HASHES_MATCH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.942Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.942Z - Received raw message of length 173
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.942Z - Received json message of type OUTPUTS_HASHES_MATCH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.943Z - [Messenger] Sending message type: GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.944Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - Serializing response for OUTPUTS_HASHES_MATCH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - Responding to OUTPUTS_HASHES_MATCH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - Done responding to the client outputsHashesMatch
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 3. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - Received raw message of length 129
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.945Z - [Messenger] Received message, length: 4
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - Received json message of type GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - Serializing response for GET_ESTIMATED_TASK_TIMINGS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - Responding to GET_ESTIMATED_TASK_TIMINGS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.945Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.946Z - [Messenger] Received message, length: 22
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.946Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.946Z - Received raw message of length 172
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.946Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.946Z - Received json message of type RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.947Z - [Messenger] Sending message type: GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.947Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.948Z - Serializing response for RECORD_OUTPUTS_HASH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.948Z - Responding to RECORD_OUTPUTS_HASH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.948Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.948Z - Done responding to the client recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.948Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.948Z - Received raw message of length 129
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.948Z - Received json message of type GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.948Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.948Z - Serializing response for GET_ESTIMATED_TASK_TIMINGS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.949Z - Responding to GET_ESTIMATED_TASK_TIMINGS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.949Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.949Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.949Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 1.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.949Z - [Messenger] Received message, length: 22
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.949Z - [Messenger] Sending message type: OUTPUTS_HASHES_MATCH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.949Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.949Z - Received raw message of length 165
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.949Z - Received json message of type OUTPUTS_HASHES_MATCH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.952Z - [Messenger] Sending message type: OUTPUTS_HASHES_MATCH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.952Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.952Z - Serializing response for OUTPUTS_HASHES_MATCH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.952Z - Responding to OUTPUTS_HASHES_MATCH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.952Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.952Z - Done responding to the client outputsHashesMatch
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.952Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 3. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.952Z - Received raw message of length 164
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.952Z - [Messenger] Received message, length: 4
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.952Z - Received json message of type OUTPUTS_HASHES_MATCH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.953Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.953Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.954Z - Serializing response for OUTPUTS_HASHES_MATCH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.954Z - Responding to OUTPUTS_HASHES_MATCH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.954Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.954Z - Done responding to the client outputsHashesMatch
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.954Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 2. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.954Z - Received raw message of length 164
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.954Z - Received json message of type RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.954Z - [Messenger] Received message, length: 4
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.955Z - [Messenger] Sending message type: RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.955Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.956Z - Serializing response for RECORD_OUTPUTS_HASH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.956Z - Responding to RECORD_OUTPUTS_HASH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.956Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.956Z - Done responding to the client recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.956Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.956Z - Received raw message of length 163
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.956Z - Received json message of type RECORD_OUTPUTS_HASH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.956Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.958Z - Serializing response for RECORD_OUTPUTS_HASH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.958Z - Responding to RECORD_OUTPUTS_HASH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.958Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.958Z - Done responding to the client recordOutputsHash
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:54.958Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:54.958Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.528Z - Established a connection. Number of open connections: 6
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.529Z - Closed a connection. Number of open connections: 5
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.530Z - Established a connection. Number of open connections: 6
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.530Z - Closed a connection. Number of open connections: 5
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.530Z - Established a connection. Number of open connections: 6
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.530Z - [Messenger] Setting up socket listeners
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.531Z - [Messenger] listen() complete
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.532Z - [Messenger] Sending message type: GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.532Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.544Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.544Z - Received json message of type GET_NX_CONSOLE_STATUS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.544Z - Serializing response for GET_NX_CONSOLE_STATUS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.544Z - Responding to GET_NX_CONSOLE_STATUS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.544Z - [REQUEST]: Responding to the client. handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.544Z - Done responding to the client handleGetNxConsoleStatus
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.544Z - Handled json message GET_NX_CONSOLE_STATUS. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.545Z - [Messenger] Received message, length: 22
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.586Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.586Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.586Z - Received raw message of length 32
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.586Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.586Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.586Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.589Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.589Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.589Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.589Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.590Z - Time taken for 'total for creating and serializing project graph' 3.1475409995764494ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.591Z - Done responding to the client project-graph
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.591Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3. Response time: 2.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.591Z - [Messenger] Received message, length: 139953
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.593Z - [Messenger] Sending message type: PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.593Z - Received raw message of length 477
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.593Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.593Z - Received json message of type PRE_TASKS_EXECUTION
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.593Z - Serializing response for PRE_TASKS_EXECUTION message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.593Z - Responding to PRE_TASKS_EXECUTION message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.593Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.593Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.593Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.593Z - Time taken for 'preTasksExecution' 0.11087499931454659ms
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.593Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.631Z - [Messenger] Sending message type: HASH_TASKS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.631Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.631Z - Received raw message of length 6021
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.631Z - Received json message of type HASH_TASKS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.631Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.634Z - Wrote project graph cache to /Users/sergiolombana/Documents/mfe-test/mfe-what/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 272.75µs - processed 1 tasks (setup: 212.25µs, parallel_planning: 54.084µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12967230845161471963" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Adding "12874640344271420069" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset with inputs: Hash Value: "11483075152560063981"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 609.292µs - processed 1 plans (setup: 52.792µs, hashing: 555.75µs, assembly: 143.209µs)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.635Z - Serializing response for HASH_TASKS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.635Z - Responding to HASH_TASKS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.635Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.635Z - Time taken for 'write cache' 2.3948750011622906ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.636Z - Done responding to the client handleHashTasks
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.636Z - Handled json message HASH_TASKS. Handling time: 4. Response time: 1.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.636Z - [Messenger] Received message, length: 10754
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.693Z - [Messenger] Sending message type: GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.694Z - [Messenger] Message sent
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.694Z - Received raw message of length 86
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.694Z - Received json message of type GET_ESTIMATED_TASK_TIMINGS
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.694Z - Serializing response for GET_ESTIMATED_TASK_TIMINGS message in json mode
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.694Z - Responding to GET_ESTIMATED_TASK_TIMINGS message
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.694Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.694Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:12:56.694Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v22.5.1 Daemon Client] - 2026-02-19T19:12:56.695Z - [Messenger] Received message, length: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.149Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.153Z - [WATCHER]: 1 file(s) created or restored, 0 file(s) modified, 1 file(s) deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.154Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.263Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.263Z - [REQUEST]: .env.swp
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.263Z - [REQUEST]: .env.swx
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.277Z - Time taken for 'hash changed files from watcher' 6.437291998416185ms
+Time for 'plugin worker 15542 code loading' 8.790917001664639
+Time for 'plugin worker 15543 code loading' 7.225832998752594
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.342Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 76.57912499830127ms
+Time for 'plugin worker 15544 code loading' 6.602207999676466
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.345Z - Time taken for 'start-plugin-worker:nx/core/package-json' 75.75220799818635ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.9514579996466637
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.777Z - Time taken for 'build-project-configs' 509.8564999997616ms
+Time for 'build typescript dependencies' 0.07691700011491776
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.781Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.781Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.781Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:06.781Z - Time taken for 'total execution time for createProjectGraph()' 5.682166002690792ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.230Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.231Z - [WATCHER]: .env.swp was deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.231Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.434Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.434Z - [REQUEST]: 
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.434Z - [REQUEST]: .env.swp
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.446Z - Time taken for 'hash changed files from watcher' 0.29054100066423416ms
+Time for 'plugin worker 15547 code loading' 7.0564580000936985
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.505Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 68.11266700178385ms
+Time for 'plugin worker 15548 code loading' 6.85945899784565
+Time for 'plugin worker 15549 code loading' 7.0110420025885105
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.518Z - Time taken for 'start-plugin-worker:nx/core/package-json' 76.36145799979568ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.789333999156952
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.901Z - Time taken for 'build-project-configs' 463.14641600102186ms
+Time for 'build typescript dependencies' 0.0825830027461052
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.905Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.905Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.905Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:07.905Z - Time taken for 'total execution time for createProjectGraph()' 5.080000001937151ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:44.672Z - [WATCHER]: 1 file(s) created or restored, 0 file(s) modified, 1 file(s) deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:44.673Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:44.673Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:44.776Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:44.777Z - [REQUEST]: apps/mfe-four/.env.swp
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:44.777Z - [REQUEST]: apps/mfe-four/.env.swx
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:44.787Z - Time taken for 'hash changed files from watcher' 2.340624999254942ms
+Time for 'plugin worker 15567 code loading' 6.933749999850988
+Time for 'plugin worker 15568 code loading' 6.044167000800371
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:44.845Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 65.27674999833107ms
+Time for 'plugin worker 15569 code loading' 6.748125001788139
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:44.858Z - Time taken for 'start-plugin-worker:nx/core/project-json' 72.88595899939537ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.7520000003278255
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:45.222Z - Time taken for 'build-project-configs' 441.57766599953175ms
+Time for 'build typescript dependencies' 0.6814580000936985
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:45.230Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:45.230Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:45.230Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:45.231Z - Time taken for 'total execution time for createProjectGraph()' 9.183915998786688ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.089Z - [WATCHER]: apps/mfe-four/.env.swp was deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.090Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.090Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.293Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.293Z - [REQUEST]: 
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.293Z - [REQUEST]: apps/mfe-four/.env.swp
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.305Z - Time taken for 'hash changed files from watcher' 0.3150000013411045ms
+Time for 'plugin worker 15572 code loading' 5.910166002810001
+Time for 'plugin worker 15574 code loading' 6.798624999821186
+Time for 'plugin worker 15573 code loading' 6.773499999195337
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.365Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 68.58312499895692ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.367Z - Time taken for 'start-plugin-worker:nx/core/project-json' 64.34095799922943ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.6699590012431145
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.751Z - Time taken for 'build-project-configs' 453.9779590032995ms
+Time for 'build typescript dependencies' 0.06958400085568428
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.755Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.755Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.755Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:15:50.755Z - Time taken for 'total execution time for createProjectGraph()' 4.202207997441292ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:13.706Z - [WATCHER]: 1 file(s) created or restored, 0 file(s) modified, 1 file(s) deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:13.706Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:13.706Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:13.808Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:13.808Z - [REQUEST]: apps/shell/src/main.tsx
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:13.808Z - [REQUEST]: apps/shell/src/main.tsx.tmp.12583.1771528753575
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:13.812Z - Time taken for 'hash changed files from watcher' 0.21637500077486038ms
+Time for 'plugin worker 15734 code loading' 9.601041000336409
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:13.876Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 67.01483299955726ms
+Time for 'plugin worker 15735 code loading' 7.841582998633385
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:13.876Z - Time taken for 'start-plugin-worker:nx/core/package-json' 66.18166600167751ms
+Time for 'plugin worker 15736 code loading' 10.015499997884035
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.6319169998168945
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:14.292Z - Time taken for 'build-project-configs' 482.4985419996083ms
+Time for 'build typescript dependencies' 0.72325000166893
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:14.296Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:14.297Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:14.297Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:14.297Z - Time taken for 'total execution time for createProjectGraph()' 5.129832997918129ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.242Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.243Z - [WATCHER]: 1 file(s) created or restored, 0 file(s) modified, 1 file(s) deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.243Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.344Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.344Z - [REQUEST]: apps/shell/src/App.tsx
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.344Z - [REQUEST]: apps/shell/src/App.tsx.tmp.12583.1771528764181
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.348Z - Time taken for 'hash changed files from watcher' 0.19408299773931503ms
+Time for 'plugin worker 15740 code loading' 7.011166002601385
+Time for 'plugin worker 15742 code loading' 6.221791997551918
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.399Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 54.05358299985528ms
+Time for 'plugin worker 15741 code loading' 5.925500001758337
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.410Z - Time taken for 'start-plugin-worker:nx/core/package-json' 63.90362500026822ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.730374999344349
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.787Z - Time taken for 'build-project-configs' 441.4557920023799ms
+Time for 'build typescript dependencies' 0.7124160006642342
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.791Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.791Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.791Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:19:24.791Z - Time taken for 'total execution time for createProjectGraph()' 4.9185840003192425ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:44.876Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:44.876Z - [WATCHER]: 1 file(s) created or restored, 0 file(s) modified, 1 file(s) deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:44.876Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:44.977Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:44.977Z - [REQUEST]: apps/shell/src/App.tsx
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:44.977Z - [REQUEST]: apps/shell/src/App.tsx.tmp.12583.1771529384796
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:44.982Z - Time taken for 'hash changed files from watcher' 0.22300000116229057ms
+Time for 'plugin worker 20705 code loading' 7.75645799934864
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:45.032Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 53.897207997739315ms
+Time for 'plugin worker 20706 code loading' 7.142209000885487
+Time for 'plugin worker 20707 code loading' 7.8592090010643005
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:45.042Z - Time taken for 'start-plugin-worker:nx/core/package-json' 62.37391600012779ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:45.043Z - Time taken for 'start-plugin-worker:nx/core/project-json' 62.937541998922825ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.5622910000383854
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:45.441Z - Time taken for 'build-project-configs' 461.1491659991443ms
+Time for 'build typescript dependencies' 0.6669169999659061
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:45.445Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:45.445Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:45.445Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:29:45.445Z - Time taken for 'total execution time for createProjectGraph()' 5.218458000570536ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:41.991Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:41.991Z - [WATCHER]: 1 file(s) created or restored, 0 file(s) modified, 1 file(s) deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:41.991Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:42.092Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:42.092Z - [REQUEST]: apps/shell/src/main.tsx
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:42.092Z - [REQUEST]: apps/shell/src/main.tsx.tmp.12583.1771529921848
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:42.096Z - Time taken for 'hash changed files from watcher' 0.17549999803304672ms
+Time for 'plugin worker 24285 code loading' 7.033082999289036
+Time for 'plugin worker 24286 code loading' 6.602792002260685
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:42.147Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 54.333167001605034ms
+Time for 'plugin worker 24287 code loading' 6.597042001783848
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.874499998986721
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:42.538Z - Time taken for 'build-project-configs' 443.19754200056195ms
+Time for 'build typescript dependencies' 0.720415998250246
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:42.542Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:42.542Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:42.542Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:38:42.542Z - Time taken for 'total execution time for createProjectGraph()' 5.5457499995827675ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:06.597Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:06.597Z - [WATCHER]: _tmp_29732_245f797e438be375ca47c347517dbfa8 was deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:06.597Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:06.798Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:06.798Z - [REQUEST]: 
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:06.798Z - [REQUEST]: _tmp_29732_245f797e438be375ca47c347517dbfa8
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:06.803Z - Time taken for 'hash changed files from watcher' 0.0733329989016056ms
+Time for 'plugin worker 29733 code loading' 6.766874998807907
+Time for 'plugin worker 29734 code loading' 6.565625000745058
+Time for 'plugin worker 29735 code loading' 6.652791000902653
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:06.862Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 62.098540998995304ms
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:06.866Z - Time taken for 'start-plugin-worker:nx/core/package-json' 65.40816699713469ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.6365419998764992
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.150Z - [Server] lock file hash changed! old=7375174292212115583, new=17682049816641383866
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.150Z - [Server] Daemon outdated: LOCK_FILES_CHANGED
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.150Z - [Server] Restarting daemon...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.151Z - Restarting daemon with script: /Users/sergiolombana/Documents/mfe-test/mfe-what/node_modules/.pnpm/nx@22.5.1/node_modules/nx/src/daemon/server/start.js
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.151Z - Old daemon __dirname: /Users/sergiolombana/Documents/mfe-test/mfe-what/node_modules/.pnpm/nx@22.5.1/node_modules/nx/src/daemon/server
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.151Z - Current process.execPath: /Users/sergiolombana/.nvm/versions/node/v18.20.4/bin/node
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.151Z - Started new daemon process in background
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.152Z - Closed a connection. Number of open connections: 5
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.152Z - Closed a connection. Number of open connections: 4
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.152Z - Closed a connection. Number of open connections: 3
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.152Z - Closed a connection. Number of open connections: 2
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.152Z - Closed a connection. Number of open connections: 1
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.152Z - Closed a connection. Number of open connections: 0
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.152Z - [WATCHER]: Stopping the watcher for /Users/sergiolombana/Documents/mfe-test/mfe-what (sources)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.153Z - [WATCHER]: Stopping the watcher for /Users/sergiolombana/Documents/mfe-test/mfe-what (outputs)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.153Z - [NX-CONSOLE]: Cleaning up latest Nx installation from /private/var/folders/9q/6tqbgyws2yzdzm8dkw4hz5_00000gn/T/tmp-13633-lcQDAzS24TNM
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.153Z - Server stopped because: "LOCK_FILES_CHANGED"
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.338Z - New daemon starting from: /Users/sergiolombana/Documents/mfe-test/mfe-what/node_modules/.pnpm/nx@22.5.1/node_modules/nx/src/daemon/server/server.js
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.339Z - New daemon __dirname: /Users/sergiolombana/Documents/mfe-test/mfe-what/node_modules/.pnpm/nx@22.5.1/node_modules/nx/src/daemon/server
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.339Z - New daemon nxVersion: 22.5.1
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.339Z - New daemon getInstalledNxVersion(): 22.5.1
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.341Z - [Server] Starting outdated check interval (20ms)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.342Z - Started listening on: /private/var/folders/9q/6tqbgyws2yzdzm8dkw4hz5_00000gn/T/7e24898790743f63fc58/d.sock
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.343Z - [WATCHER]: Subscribed to changes within: /Users/sergiolombana/Documents/mfe-test/mfe-what (native)
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:07.343Z - [NX-CONSOLE]: Pulling latest Nx (latest) to check console status...
+Fetching nx...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.296Z - [WATCHER]: 1 file(s) created or restored, 0 file(s) modified, 1 file(s) deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.297Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.297Z - [WATCHER]: Processing file changes in outputs
+Time for 'plugin worker 29756 code loading' 6.358457997441292
+Time for 'plugin worker 29757 code loading' 5.9320420026779175
+Time for 'plugin worker 29758 code loading' 6.103124998509884
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.491Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.491Z - [REQUEST]: apps/shell/package.json
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.491Z - [REQUEST]: apps/shell/package.json.3272676501
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.492Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.492Z - [REQUEST]: apps/shell/package.json
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.492Z - [REQUEST]: apps/shell/package.json.3272676501
+Time for 'nx/core/project-json:createNodes' 0.9238750003278255
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 20.449999999254942
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.625874999910593
+Time for 'build typescript dependencies' 30.9375
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.815Z - [SYNC]: collect registered sync generators
+Time for 'build typescript dependencies' 1.5979159995913506
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.820Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.821Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:08.821Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:20.052Z - [NX-CONSOLE]: Successfully pulled latest Nx to /private/var/folders/9q/6tqbgyws2yzdzm8dkw4hz5_00000gn/T/tmp-29738-djsd7kU04VGY
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:20.167Z - [NX-CONSOLE]: Using local implementation (NX_USE_LOCAL=true or inner call)
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:51:20.167Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:09.652Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:09.652Z - [WATCHER]: 1 file(s) created or restored, 0 file(s) modified, 1 file(s) deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:09.652Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:09.753Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:09.753Z - [REQUEST]: apps/shell/src/main.tsx
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:09.753Z - [REQUEST]: apps/shell/src/main.tsx.tmp.12583.1771530729516
+Time for 'plugin worker 30653 code loading' 7.679541997611523
+Time for 'plugin worker 30655 code loading' 7.897624999284744
+Time for 'plugin worker 30654 code loading' 7.395082999020815
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.7330420017242432
+Time for 'build typescript dependencies' 0.8647079989314079
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:10.322Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:10.323Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:10.323Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:17.653Z - [WATCHER]: 1 file(s) created or restored, 0 file(s) modified, 1 file(s) deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:17.653Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:17.654Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:17.755Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:17.755Z - [REQUEST]: apps/shell/src/main.tsx
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:17.755Z - [REQUEST]: apps/shell/src/main.tsx.tmp.12583.1771530737589
+Time for 'plugin worker 30710 code loading' 10.574208002537489
+Time for 'plugin worker 30711 code loading' 11.379457999020815
+Time for 'plugin worker 30712 code loading' 11.06887499988079
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.8136670030653477
+Time for 'build typescript dependencies' 0.8477080017328262
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:18.238Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:18.238Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:52:18.238Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:38.822Z - [WATCHER]: 1 file(s) created or restored, 0 file(s) modified, 1 file(s) deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:38.822Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:38.822Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:38.924Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:38.924Z - [REQUEST]: apps/shell/src/App.tsx
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:38.924Z - [REQUEST]: apps/shell/src/App.tsx.tmp.12583.1771530998664
+Time for 'plugin worker 32721 code loading' 7.034291997551918
+Time for 'plugin worker 32722 code loading' 6.969666998833418
+Time for 'plugin worker 32723 code loading' 6.840124998241663
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.7586250007152557
+Time for 'build typescript dependencies' 0.6825410015881062
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:39.383Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:39.384Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:39.384Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:43.011Z - [WATCHER]: Processing file changes in outputs
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:43.011Z - [WATCHER]: 1 file(s) created or restored, 0 file(s) modified, 1 file(s) deleted
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:43.011Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:43.111Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:43.111Z - [REQUEST]: apps/shell/src/App.tsx
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:43.111Z - [REQUEST]: apps/shell/src/App.tsx.tmp.12583.1771531002945
+Time for 'plugin worker 32752 code loading' 7.515499997884035
+Time for 'plugin worker 32753 code loading' 6.683041997253895
+Time for 'plugin worker 32754 code loading' 6.5444590002298355
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.6530000008642673
+Time for 'build typescript dependencies' 0.7374590002000332
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:43.560Z - [SYNC]: collect registered sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:43.561Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.5.1 Daemon Server] - 2026-02-19T19:56:43.561Z - [SYNC]: nx.json hash is the same, not collecting global sync generators

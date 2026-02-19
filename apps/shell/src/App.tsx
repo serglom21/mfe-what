@@ -1,23 +1,39 @@
 import React, { lazy, Suspense, useState } from 'react';
 import * as Sentry from '@sentry/react';
 
-// Remote MFEs loaded via Module Federation — wrapped with named profilers so
-// Sentry span.description shows the MFE name instead of the generic '<App>'.
-const MfeHeader = lazy(() =>
-  import('mfe_header/App').then(m => ({ default: Sentry.withProfiler(m.default, { name: 'mfe-header' }) }))
-);
-const MfeOne = lazy(() =>
-  import('mfe_one/App').then(m => ({ default: Sentry.withProfiler(m.default, { name: 'mfe-one' }) }))
-);
-const MfeTwo = lazy(() =>
-  import('mfe_two/App').then(m => ({ default: Sentry.withProfiler(m.default, { name: 'mfe-two' }) }))
-);
-const MfeThree = lazy(() =>
-  import('mfe_three/App').then(m => ({ default: Sentry.withProfiler(m.default, { name: 'mfe-three' }) }))
-);
-const MfeFour = lazy(() =>
-  import('mfe_four/App').then(m => ({ default: Sentry.withProfiler(m.default, { name: 'mfe-four' }) }))
-);
+// Remote MFEs loaded via Module Federation. Each load span uses a generic
+// name ('mfe.load') and identifies the MFE via the 'mfe.name' span attribute,
+// keeping span grouping consistent while still allowing per-MFE filtering.
+const MfeHeader = lazy(() => {
+  const span = Sentry.startInactiveSpan({ name: 'mfe.load', op: 'mfe.load', attributes: { 'mfe.name': 'mfe-header' } });
+  return import('mfe_header/App')
+    .then(m => ({ default: Sentry.withProfiler(m.default, { name: 'mfe-header' }) }))
+    .finally(() => span?.end());
+});
+const MfeOne = lazy(() => {
+  const span = Sentry.startInactiveSpan({ name: 'mfe.load', op: 'mfe.load', attributes: { 'mfe.name': 'mfe-one' } });
+  return import('mfe_one/App')
+    .then(m => ({ default: Sentry.withProfiler(m.default, { name: 'mfe-one' }) }))
+    .finally(() => span?.end());
+});
+const MfeTwo = lazy(() => {
+  const span = Sentry.startInactiveSpan({ name: 'mfe.load', op: 'mfe.load', attributes: { 'mfe.name': 'mfe-two' } });
+  return import('mfe_two/App')
+    .then(m => ({ default: Sentry.withProfiler(m.default, { name: 'mfe-two' }) }))
+    .finally(() => span?.end());
+});
+const MfeThree = lazy(() => {
+  const span = Sentry.startInactiveSpan({ name: 'mfe.load', op: 'mfe.load', attributes: { 'mfe.name': 'mfe-three' } });
+  return import('mfe_three/App')
+    .then(m => ({ default: Sentry.withProfiler(m.default, { name: 'mfe-three' }) }))
+    .finally(() => span?.end());
+});
+const MfeFour = lazy(() => {
+  const span = Sentry.startInactiveSpan({ name: 'mfe.load', op: 'mfe.load', attributes: { 'mfe.name': 'mfe-four' } });
+  return import('mfe_four/App')
+    .then(m => ({ default: Sentry.withProfiler(m.default, { name: 'mfe-four' }) }))
+    .finally(() => span?.end());
+});
 
 type MfeKey = 'header' | 'one' | 'two' | 'three' | 'four';
 

@@ -14,7 +14,9 @@ import {
   makeFetchTransport,
   makeMultiplexedTransport,
   moduleMetadataIntegration,
+  setMeasurement,
 } from '@sentry/browser';
+import { onCLS, onFCP, onLCP, onTTFB, onINP } from 'web-vitals';
 import App from './App';
 
 Sentry.init({
@@ -32,6 +34,11 @@ Sentry.init({
       useNavigationType,
       createRoutesFromChildren,
       matchRoutes,
+      // Don't cancel the pageload span when the tab goes to background.
+      // The default (true) closes the span immediately on visibilitychange,
+      // which kills it before LCP/FCP/CLS/TTFB PerformanceObserver callbacks
+      // have a chance to flush their measurements onto the span.
+      markBackgroundSpan: false,
     }),
 
     Sentry.replayIntegration(),
@@ -44,8 +51,11 @@ Sentry.init({
   transport: makeMultiplexedTransport(
     makeFetchTransport,
     ({ getEvent }) => {
-      // Handle error events
-      const event = getEvent(['event']);
+      // Check error events first, then transaction events (which carry
+      // Web Vitals measurements and custom MFE spans).
+      // Transactions without MFE stack frames (e.g. page-load vitals) fall
+      // through to the default shell DSN — correct since vitals are page-level.
+      const event = getEvent(['event']) ?? getEvent(['transaction']);
       const frames = event?.exception?.values?.[0]?.stacktrace?.frames;
 
       if (frames) {
@@ -83,6 +93,18 @@ Sentry.init({
 
   environment: import.meta.env.MODE,
 });
+
+// Explicitly capture Web Vitals using the web-vitals library and attach them
+// to the active root span via setMeasurement. This is a reliable fallback for
+// environments (Vite dev mode) where Sentry's internal PerformanceObserver
+// may not flush measurements before the pageload span closes.
+onTTFB(m => setMeasurement('ttfb', m.value, 'millisecond'));
+onFCP(m => setMeasurement('fcp', m.value, 'millisecond'));
+// reportAllChanges so we capture the earliest LCP/CLS values while the
+// pageload span is still open, rather than waiting for finalization.
+onLCP(m => setMeasurement('lcp', m.value, 'millisecond'), { reportAllChanges: true });
+onCLS(m => setMeasurement('cls', m.value, ''), { reportAllChanges: true });
+onINP(m => setMeasurement('inp', m.value, 'millisecond'), { reportAllChanges: true });
 
 const SentryRoutes = Sentry.withSentryReactRouterV6Routing(Routes);
 

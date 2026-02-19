@@ -1,0 +1,337 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.5.1",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".gitignore",
+        "hash": "12967230845161471963"
+      },
+      {
+        "file": "README.md",
+        "hash": "4781664868306564578"
+      },
+      {
+        "file": "app.png",
+        "hash": "10720434375947060154"
+      },
+      {
+        "file": "nx.json",
+        "hash": "12874640344271420069"
+      },
+      {
+        "file": "package.json",
+        "hash": "2945579657694465330"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "10513430712568097644"
+      },
+      {
+        "file": "pnpm-workspace.yaml",
+        "hash": "1329770009706368896"
+      },
+      {
+        "file": "spans.png",
+        "hash": "17560313059901076926"
+      },
+      {
+        "file": "start.sh",
+        "hash": "5521650460320966904"
+      },
+      {
+        "file": "trace.png",
+        "hash": "1011953566960384873"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "16611576500275656305"
+      }
+    ],
+    "projectFileMap": {
+      "mfe-three": [
+        {
+          "file": "apps/mfe-three/.env.example",
+          "hash": "4419615508447716770"
+        },
+        {
+          "file": "apps/mfe-three/index.html",
+          "hash": "9802768705135492883"
+        },
+        {
+          "file": "apps/mfe-three/package.json",
+          "hash": "14900143118979089748",
+          "deps": [
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@sentry/vite-plugin",
+            "npm:@vitejs/plugin-react",
+            "npm:@originjs/vite-plugin-federation",
+            "npm:typescript",
+            "npm:vite",
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/mfe-three/project.json",
+          "hash": "1178574033372177857"
+        },
+        {
+          "file": "apps/mfe-three/src/App.tsx",
+          "hash": "17977166793850091300"
+        },
+        {
+          "file": "apps/mfe-three/src/main.tsx",
+          "hash": "7274795747101464863"
+        },
+        {
+          "file": "apps/mfe-three/tsconfig.json",
+          "hash": "5833928319589863296"
+        },
+        {
+          "file": "apps/mfe-three/vite.config.ts",
+          "hash": "2883972397113431088"
+        }
+      ],
+      "mfe-header": [
+        {
+          "file": "apps/mfe-header/.env.example",
+          "hash": "17400384460899844266"
+        },
+        {
+          "file": "apps/mfe-header/index.html",
+          "hash": "1913976332562491961"
+        },
+        {
+          "file": "apps/mfe-header/package.json",
+          "hash": "5034929346401378833",
+          "deps": [
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@sentry/vite-plugin",
+            "npm:@vitejs/plugin-react",
+            "npm:@originjs/vite-plugin-federation",
+            "npm:typescript",
+            "npm:vite",
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/mfe-header/project.json",
+          "hash": "2627851480344460830"
+        },
+        {
+          "file": "apps/mfe-header/src/App.tsx",
+          "hash": "3067126571126893137"
+        },
+        {
+          "file": "apps/mfe-header/src/main.tsx",
+          "hash": "4891285001526918938"
+        },
+        {
+          "file": "apps/mfe-header/tsconfig.json",
+          "hash": "5833928319589863296"
+        },
+        {
+          "file": "apps/mfe-header/vite.config.ts",
+          "hash": "14829323377614849352"
+        }
+      ],
+      "shell": [
+        {
+          "file": "apps/shell/.env.example",
+          "hash": "5049055430911747522"
+        },
+        {
+          "file": "apps/shell/index.html",
+          "hash": "15603058963364049079"
+        },
+        {
+          "file": "apps/shell/package.json",
+          "hash": "7396678657206816546",
+          "deps": [
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@vitejs/plugin-react",
+            "npm:@originjs/vite-plugin-federation",
+            "npm:typescript",
+            "npm:vite",
+            "npm:@sentry/browser",
+            "npm:@sentry/react",
+            "npm:react",
+            "npm:react-dom",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/shell/project.json",
+          "hash": "721813426250327461"
+        },
+        {
+          "file": "apps/shell/src/App.tsx",
+          "hash": "4189809383511033263"
+        },
+        {
+          "file": "apps/shell/src/declarations.d.ts",
+          "hash": "12943221679930058350"
+        },
+        {
+          "file": "apps/shell/src/main.tsx",
+          "hash": "16058728684242723941"
+        },
+        {
+          "file": "apps/shell/src/vite-env.d.ts",
+          "hash": "13104044411869980399"
+        },
+        {
+          "file": "apps/shell/tsconfig.json",
+          "hash": "12846005043955679446"
+        },
+        {
+          "file": "apps/shell/vite.config.ts",
+          "hash": "16874520000744654691"
+        }
+      ],
+      "mfe-one": [
+        {
+          "file": "apps/mfe-one/.env.example",
+          "hash": "12299242824346871105"
+        },
+        {
+          "file": "apps/mfe-one/index.html",
+          "hash": "1096293008719666431"
+        },
+        {
+          "file": "apps/mfe-one/package.json",
+          "hash": "12198456152774424854",
+          "deps": [
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@sentry/vite-plugin",
+            "npm:@vitejs/plugin-react",
+            "npm:@originjs/vite-plugin-federation",
+            "npm:typescript",
+            "npm:vite",
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/mfe-one/project.json",
+          "hash": "6880213771085542184"
+        },
+        {
+          "file": "apps/mfe-one/src/App.tsx",
+          "hash": "1415459225595373013"
+        },
+        {
+          "file": "apps/mfe-one/src/main.tsx",
+          "hash": "9335150522706119426"
+        },
+        {
+          "file": "apps/mfe-one/tsconfig.json",
+          "hash": "5833928319589863296"
+        },
+        {
+          "file": "apps/mfe-one/vite.config.ts",
+          "hash": "14494087670086473881"
+        }
+      ],
+      "mfe-two": [
+        {
+          "file": "apps/mfe-two/.env.example",
+          "hash": "1648701199570733725"
+        },
+        {
+          "file": "apps/mfe-two/index.html",
+          "hash": "4785435987458324258"
+        },
+        {
+          "file": "apps/mfe-two/package.json",
+          "hash": "2441969170758361784",
+          "deps": [
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@sentry/vite-plugin",
+            "npm:@vitejs/plugin-react",
+            "npm:@originjs/vite-plugin-federation",
+            "npm:typescript",
+            "npm:vite",
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/mfe-two/project.json",
+          "hash": "7247448868301650612"
+        },
+        {
+          "file": "apps/mfe-two/src/App.tsx",
+          "hash": "6457679849141536380"
+        },
+        {
+          "file": "apps/mfe-two/src/main.tsx",
+          "hash": "7274795747101464863"
+        },
+        {
+          "file": "apps/mfe-two/tsconfig.json",
+          "hash": "5833928319589863296"
+        },
+        {
+          "file": "apps/mfe-two/vite.config.ts",
+          "hash": "5506778056141776517"
+        }
+      ],
+      "mfe-four": [
+        {
+          "file": "apps/mfe-four/.env.example",
+          "hash": "2749589542675096371"
+        },
+        {
+          "file": "apps/mfe-four/index.html",
+          "hash": "3216567686708614681"
+        },
+        {
+          "file": "apps/mfe-four/package.json",
+          "hash": "4421465930596060748",
+          "deps": [
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@sentry/vite-plugin",
+            "npm:@vitejs/plugin-react",
+            "npm:@originjs/vite-plugin-federation",
+            "npm:typescript",
+            "npm:vite",
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/mfe-four/project.json",
+          "hash": "9576958873163660075"
+        },
+        {
+          "file": "apps/mfe-four/src/App.tsx",
+          "hash": "3275630750923152593"
+        },
+        {
+          "file": "apps/mfe-four/src/main.tsx",
+          "hash": "7274795747101464863"
+        },
+        {
+          "file": "apps/mfe-four/tsconfig.json",
+          "hash": "5833928319589863296"
+        },
+        {
+          "file": "apps/mfe-four/vite.config.ts",
+          "hash": "588165297184158584"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "9544335704992823038"
+}

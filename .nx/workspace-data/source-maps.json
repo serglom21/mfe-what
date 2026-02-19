@@ -1,0 +1,998 @@
+{
+  "apps/mfe-four": {
+    "root": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "apps/mfe-four/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.executor": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.command": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.cwd": [
+      "apps/mfe-four/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "apps/mfe-header": {
+    "root": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "apps/mfe-header/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.executor": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.command": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.cwd": [
+      "apps/mfe-header/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "apps/mfe-one": {
+    "root": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "apps/mfe-one/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.executor": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.command": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.cwd": [
+      "apps/mfe-one/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "apps/mfe-three": {
+    "root": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "apps/mfe-three/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.executor": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.command": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.cwd": [
+      "apps/mfe-three/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "apps/mfe-two": {
+    "root": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "apps/mfe-two/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.executor": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.command": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.cwd": [
+      "apps/mfe-two/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "apps/shell": {
+    "root": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.executor": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.command": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.preview.options.cwd": [
+      "apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.preview.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  }
+}
